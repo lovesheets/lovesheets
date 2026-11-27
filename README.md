@@ -108,7 +108,8 @@ READ ME wipp🤤🤤🤤🤤
 <img width="50" height="30" alt="105148710_QPIirgZ8MAlClFn" src="https://github.com/user-attachments/assets/638f217a-3257-4842-9540-483d0dc41737" />
 <img width="50" height="30" alt="105149579_shp0pLS1A4lLwhz" src="https://github.com/user-attachments/assets/12fadcee-31c7-49d9-9622-93f9a82be00d" />
 <img width="50" height="30" alt="105149980_vcZ63SQ28WlCuMI" src="https://github.com/user-attachments/assets/6209a3d8-0004-436e-b773-66ca963c4764" />
-<img width="50" height="30" alt="105149956_PrDQ4VoIqktoUbB" src="https://github.com/user-attachments/assets/bd2993ba-7aac-4604-8b52-20243cd36c76" /><img src="https://catbox.moe" width="50" height="30">
+<img width="50" height="30" alt="105149956_PrDQ4VoIqktoUbB" src="https://github.com/user-attachments/assets/bd2993ba-7aac-4604-8b52-20243cd36c76" />
+
 
 
 
