@@ -1,6 +1,8 @@
 READ ME wipp🤤🤤🤤🤤
+ 
+<summary><b>stamps</b> ⚠️ <i>(eyestrain / lots of images!!/flashing colors ect)</i></summary>
 
-(all stamps should be 50 w and 30 h dummy keep that in mind— THIS IS A MESSAGE FOR ME SHH IGNORE IT.) 
+
 
 <div align="center">
 
