@@ -6,7 +6,7 @@
 
 <div align="center">
 <details>
-<summary>bio</summary>
+<summary>⑅　　𓈒  　　  ݁　　.вισ　ּ　 e</summary>
 
 BOO
 
