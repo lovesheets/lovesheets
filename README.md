@@ -11,12 +11,3 @@
 BOO
 
 
-<details>
-<summary>click this</summary>
-
-BOO
-
-</details>
-
-</details>
-</div>
