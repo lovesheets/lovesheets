@@ -3,9 +3,9 @@
 
 <p align="center"> ⑅　　𓈒  　　  ݁　　any/all prns　ּ　 　<img width="20" height="20" alt="tumblr_9d045f45129daf1233689d59c64b4aab_57429297_75" src="https://github.com/user-attachments/assets/aebe6a46-3fa8-4d95-af8e-223f9bdfde2c" />
 
- 　🌈🐾 　.　**𝙲𝚛𝚒𝚜𝚙**　 ݄　𝚘𝚛　𝙲𝚊𝚕𝚢𝚙𝚜�
+<p align="center">🌈🐾 .　𝙲𝚛𝚒𝚜𝚙　 ݄　𝚘𝚛　𝙲𝚊𝚕𝚢𝚙𝚜𝚘
 
-𝄞　　 ݁  　𓈒݂݂　　<img width="25" height="23" alt="tumblr_4987b74b1ec77c13c004202a4df82a0e_55e63e10_75" src="https://github.com/user-attachments/assets/6aebceb8-15a7-490f-9304-f98ae88d2551" />  ̫
+<p align="center">𝄞　　 ݁  　𓈒݂݂　　<img width="25" height="23" alt="tumblr_4987b74b1ec77c13c004202a4df82a0e_55e63e10_75" src="https://github.com/user-attachments/assets/6aebceb8-15a7-490f-9304-f98ae88d2551" />  ̫
 
 <img width="500" height="9" alt="wfz134" src="https://github.com/user-attachments/assets/66a51e41-64ac-40a4-9701-941aa9ff918e" />
 
