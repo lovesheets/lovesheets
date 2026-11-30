@@ -6,3 +6,6 @@
 
 <p align="center">ꘓ ⠀<img width="20" height="20" alt="sykr4f" src="https://github.com/user-attachments/assets/38bb6f2a-285a-4844-b272-8f562b5ebef4" />⠀ 𓏼ᣟ݂ 　 𝚊𝚗𝚢/ 𝚊𝚕𝚕 　  ۪୨♡݁݁
 <p align="center">
+<img width="20" height="20" alt="4c88e0499743127691de6fd246c2fb41f3ddf5f86be9a095bf75feabb67da762" src="https://github.com/user-attachments/assets/a00bb378-c15a-486b-aaec-cc47ffd55051" />
+<img width="20" height="20" alt="79bdf7977460c549cd5b789697c7fb7ee15622ee3e3e0032788033062bb6df2f" src="https://github.com/user-attachments/assets/ad4bf30b-f8d2-41b8-a5cc-9840aa3bd5e0" />
+<img width="20" height="20" alt="952a018d6fb90a22b59179b3465493f1a09ba7e5171297790c8cec1c3f8ec693" src="https://github.com/user-attachments/assets/1af15674-cedb-48d9-9e11-80e9fd35e14c" />
